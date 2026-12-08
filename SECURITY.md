@@ -1,6 +1,6 @@
 # Security Policy
 
-This policy covers the public BiosSystem repositories: AuraTorrent, Winnow, OriginalMS and retro-game-replicas.
+This policy covers the public BiosSystem repositories: ApexShock, writehawk, AuraTorrent, Winnow, OriginalMS, and retro-game-replicas.
 
 ## Reporting a vulnerability
 
