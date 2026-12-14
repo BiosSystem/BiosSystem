@@ -24,6 +24,13 @@ I write automation, backend services, and operational tooling in **Python**, **G
 | **Data & Web Services** | PostgreSQL, SQLite (WAL), Redis, Nginx, FastAPI, React, Next.js, Vue 3, Vite |
 | **Testing & Verification** | Pytest, Vitest, Playwright E2E, Windows Sandbox, Linux/Docker test containers |
 
+## Flagship Platforms
+
+| Platform | Domain | Architecture & Capabilities | Stack | Access |
+|---|---|---|---|---|
+| **[Hallpazz](https://hallpazz.bios-system.net/)** | Privileged Access & DevSecOps | Just-in-time (JIT) privileged access control plane for cloud, Kubernetes, databases, SSH, and identity systems. Features outbound-only Ed25519-signed connectors, OpenBao Transit sealing, S3 Object Lock WORM audit trails, SAML 2.0/SCIM 2.0, Terraform provider, Helm charts, and audited MCP agent gateways. | TypeScript, Fastify 5, React 18, PostgreSQL 16, OpenBao, Docker/Helm | [hallpazz.bios-system.net](https://hallpazz.bios-system.net/) |
+| **Workspace Manager** | Enterprise Operations | High-throughput workspace, dynamic floor planning, room reservation, and hardware asset tracking platform with SCIM 2.0 provisioning, Workday/Slack/MCP connectors, real-time SSE state sync, and dual-dialect SQLite/PostgreSQL persistence. | TypeScript, Node.js, Express 5, React 19, PostgreSQL / SQLite | Private Enterprise (`v1.49.10`) |
+
 ## Production Services (`bios-system.net`)
 
 Live services deployed behind Cloudflare Zero Trust and reverse-proxied Docker stacks with automated health checks and R2 backups:
