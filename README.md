@@ -57,6 +57,17 @@ Accounts on `bios-system.net` are approved by hand. Sniplink, Steady, and BetFor
 | **[ApexShock](https://github.com/BiosSystem/ApexShock)** | ![release](https://img.shields.io/github/v/release/BiosSystem/ApexShock?style=flat-square&label=) | Top-down 3v3 sci-fi mobile hero arena brawler for Android with 6 Vanguard heroes and Vulkan Mobile rendering. | Godot 4.3, GDScript | [Releases](https://biossystem.github.io/ApexShock/releases/) |
 | **[Neon Arcade](https://github.com/BiosSystem/retro-game-replicas)** | ![release](https://img.shields.io/github/v/release/BiosSystem/retro-game-replicas?style=flat-square&label=) | 28 original procedural arcade games with zero external assets. Offline PWA plus macOS, Windows, and Linux desktop builds. | TypeScript, Phaser 4, Tauri | [Releases](https://biossystem.github.io/retro-game-replicas/releases/) |
 
+## DevOps Take-Home Assignments
+
+Home assignments from 2022, each time-boxed and kept in its own repository. Every README covers how to run it locally, the assumptions made, and what was left out.
+
+| Project | Year | Assignment | Stack | Access |
+|---|---|---|---|---|
+| **nginx-log-triage** | 2022 | Two-hour scripting exercise: a CLI that streams Nginx access logs, reports the status mix, top clients and failing endpoints, flags one-minute 5xx spikes, and exits non-zero on a breach so it can gate cron or CI. | Python 3.11 (stdlib), pytest | Private |
+| **flask-api-k8s** | 2022 | Containerize a Flask API and deploy it to a local Kubernetes cluster: multi-stage non-root image, Helm chart with probes, resource limits, Ingress and an optional HPA, and a CI pipeline running tests, hadolint, Helm lint and the image build. | Python 3.11, Gunicorn, Docker, Helm 3, Kubernetes 1.25 (kind), GitHub Actions | Private |
+| **ansible-jammy-nginx** | 2022 | Provision a fresh Ubuntu 22.04 host idempotently: ufw rules, Docker Engine with log rotation, an Nginx container serving a templated page, and Prometheus node_exporter as a hardened systemd service, with a Vagrant VM for local runs. | Ansible (ansible-core 2.14), Docker, Nginx, node_exporter, Vagrant | Private |
+| **aws-ecs-terraform** | 2022 | Modular Terraform for an ECS Fargate API behind an ALB across two AZs with CPU autoscaling (2 to 6 tasks), a private S3 frontend behind CloudFront OAC, least-privilege IAM, and an S3 plus DynamoDB state backend ready to enable. | Terraform 1.3, AWS (ECS Fargate, ALB, S3, CloudFront, IAM) | Private |
+
 ## Delivery & Security Standards
 
 - **PR-gated delivery:** Changes land via isolated branches and pull requests documenting what was validated and what was not (for example, [AuraTorrent #172](https://github.com/BiosSystem/AuraTorrent/pull/172) patches transitive npm CVEs and re-verifies all 378 unit tests and production builds before tagging `v2.5.0`).
