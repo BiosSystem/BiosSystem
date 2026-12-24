@@ -1,10 +1,10 @@
 # BiosSystem
 
-**MLOps & DevOps Engineer** — building and operating containerized production infrastructure, CI/CD pipelines, Infrastructure as Code, and ML/LLM telemetry platforms.
+**MLOps & DevOps Engineer**, building and operating containerized production infrastructure, CI/CD pipelines, Infrastructure as Code, and ML/LLM telemetry platforms.
 
 I write automation, backend services, and operational tooling in **Python**, **Go**, **Bash**, **PowerShell**, and **TypeScript**, running live workloads across cloud, Linux, Windows, and self-hosted NAS environments.
 
-[bios-system.net](https://bios-system.net) · [Changelog](https://bios-system.net/changelog) · [Live status](https://bios-system.net/status)
+[Bios System](https://bios-system.net/s/gh-portal) · [Request access](https://bios-system.net/s/gh-request) · [Changelog](https://bios-system.net/changelog) · [Live status](https://bios-system.net/status)
 
 ## Focus Areas
 
@@ -24,33 +24,34 @@ I write automation, backend services, and operational tooling in **Python**, **G
 | **Data & Web Services** | PostgreSQL, SQLite (WAL), Redis, Nginx, FastAPI, React, Next.js, Vue 3, Vite |
 | **Testing & Verification** | Pytest, Vitest, Playwright E2E, Windows Sandbox, Linux/Docker test containers |
 
-## Flagship Platforms
+## Products
 
-| Platform | Domain | Architecture & Capabilities | Stack | Access |
+Hallpazz, Mergepazz and Workspace Manager open by request: [ask for access](https://bios-system.net/s/gh-request) and a person answers by email.
+
+| Product | For | What it does | Built with | Status |
 |---|---|---|---|---|
-| **[Hallpazz](https://hallpazz.bios-system.net/)** | Privileged Access & DevSecOps | Just-in-time (JIT) privileged access control plane for cloud, Kubernetes, databases, SSH, and identity systems. Features outbound-only Ed25519-signed connectors, OpenBao Transit sealing, S3 Object Lock WORM audit trails, SAML 2.0/SCIM 2.0, Terraform provider, Helm charts, and audited MCP agent gateways. | TypeScript, Fastify 5, React 18, PostgreSQL 16, OpenBao, Docker/Helm | [hallpazz.bios-system.net](https://hallpazz.bios-system.net/) |
-| **Workspace Manager** | Enterprise Operations | High-throughput workspace, dynamic floor planning, room reservation, and hardware asset tracking platform with SCIM 2.0 provisioning, Workday/Slack/MCP connectors, real-time SSE state sync, and dual-dialect SQLite/PostgreSQL persistence. | TypeScript, Node.js, Express 5, React 19, PostgreSQL / SQLite | Private Enterprise (`v1.49.10`) |
+| **[Hallpazz](https://bios-system.net/s/gh-hallpazz)** | Engineering and DevOps | Production access that ends by itself. People and AI agents ask for a database, a cluster or a server for minutes, a rule or a teammate approves it, and a tamper-evident log keeps every request, decision and grant. Works from the console, the command line, Slack, Backstage and Terraform. | TypeScript, Fastify, React, PostgreSQL, Docker, Helm | Early access |
+| **[Mergepazz](https://bios-system.net/s/gh-mergepazz)** | Engineering and DevOps | Reviews every pull request on your own servers, with your own AI key. Comments on the lines, searches new code for leaked keys before a model is asked, follows rules written in plain language, and sets a check on the exact commit it read. | TypeScript, Python, React, PostgreSQL, Docker | Coming soon |
+| **[Workspace Manager](https://bios-system.net/s/gh-workspace)** | HR and workplace teams | Desks, meeting rooms and parking on one floor plan, with 3D offices, people search and requests to the workspace team. In English, Hebrew and Russian. | TypeScript, Express, React, PostgreSQL, SQLite | Early access |
+| **[Sniplink](https://bios-system.net/s/gh-sniplink)** | Campaigns, shops and creators | Short links and QR codes that count people and keep bots out of the numbers, with end dates, click limits, passwords, bulk creation and an API. | Python, FastAPI, React, SQLite | Open, five links without an account |
 
-## Production Services (`bios-system.net`)
+## Services and Partners
 
-Live services deployed behind Cloudflare Zero Trust and reverse-proxied Docker stacks with automated health checks and R2 backups:
+| Service | What it does | Access |
+|---|---|---|
+| **[StreamHub](https://bios-system.net/s/gh-streamhub)** | Up to eight Twitch, YouTube and Kick streams on one screen. | Early access, with a Bios System account |
+| **[Telegram Bot Builder](https://bios-system.net/s/gh-portal)** | Store, paid channel, order form and community bots from 62 ready templates. | Early access, with a Bios System account |
+| **[StatZilla](https://bios-system.net/s/gh-statzilla)** | Player lookup by tag for Brawl Stars, Clash Royale and Clash of Clans: trophies, win rates and battle history. | Open |
+| **[Steady](https://bios-system.net/s/gh-steady)** (partner) | Browser test of speed, latency and jitter, in about 20 seconds. | Open |
+| **[BetForge](https://bios-system.net/s/gh-betforge)** (partner) | Sportsbook, bet builder and exchange that an operator runs under its own name. | Open tour |
 
-| Service | Domain | Overview | Access |
-|---|---|---|---|
-| **[Sniplink](https://bios-system.net)** | Web Services | URL shortener with real-time referrer, click, and geographic telemetry. Batch creation supported. | [bios-system.net](https://bios-system.net) (Free tier) |
-| **[Steady](https://steady.bios-system.net)** | Network Diagnostics | Browser-based throughput, ping latency, and jitter measurement over WebSockets. | [steady.bios-system.net](https://steady.bios-system.net) (Instant test) |
-| **[StreamHub](https://streamhub.bios-system.net/)** | Media & Video | Multi-stream spectator console for up to eight Twitch, YouTube, and Kick feeds simultaneously. | [streamhub.bios-system.net](https://streamhub.bios-system.net/) |
-| **[StatZilla](https://statzilla.bios-system.net)** | Telemetry | Mobile competitive rating history for Brawl Stars, Clash Royale, and Clash of Clans. | [statzilla.bios-system.net](https://statzilla.bios-system.net) |
-| **[BetForge](https://betforge.bios-system.net)** | Sports & Gaming | White-label sports betting portal with live odds feeds, bet slips, and private leagues. | [Live Demo](https://betforge.bios-system.net) (No sign-in) |
-| **[Telegram Store Bot](https://bios-system.net)** | E-Commerce | Self-hosted Telegram storefront with dynamic catalog, cart management, and inline checkout. | [Waitlist](https://bios-system.net) |
-
-Accounts on `bios-system.net` are approved by hand. Sniplink, Steady, and BetForge work without one.
+Every new account is reviewed by a person before it opens.
 
 ## Open Source & Standalone Releases
 
 | Project | Latest | Overview | Stack | Downloads |
 |---|---|---|---|---|
-| **[writehawk](https://github.com/BiosSystem/writehawk)** | ![release](https://img.shields.io/github/v/release/BiosSystem/writehawk?style=flat-square&label=) | Detects silent SSD rewrite loops and write amplification on Windows, Linux, and NAS (UGOS, DSM, TrueNAS, Unraid) with rollback ledgers. | Python 3.11+ (stdlib) | [Guide](https://biossystem.github.io/writehawk/) · [Releases](https://biossystem.github.io/writehawk/releases/) |
+| **[writehawk](https://github.com/BiosSystem/writehawk)** | ![release](https://img.shields.io/github/v/release/BiosSystem/writehawk?style=flat-square&label=) | Finds programs that keep rewriting the same file and wear out the SSD, and explains what to do. Windows 10 and 11, with Linux and NAS as a preview. | Python 3.11+ (stdlib) | [Guide](https://biossystem.github.io/writehawk/) · [Releases](https://biossystem.github.io/writehawk/releases/) |
 | **[Winnow](https://github.com/BiosSystem/Winnow)** | ![release](https://img.shields.io/github/v/release/BiosSystem/Winnow?style=flat-square&label=) | Removes bloat and telemetry from Windows 11 with pre-apply registry backups, rollback, and full undo. Fork of [Win11Debloat](https://github.com/Raphire/Win11Debloat). | PowerShell 5.1 | [Releases](https://biossystem.github.io/Winnow/releases/) |
 | **[AuraTorrent](https://github.com/BiosSystem/AuraTorrent)** | ![release](https://img.shields.io/github/v/release/BiosSystem/AuraTorrent?style=flat-square&label=) | Web UI for qBittorrent with a bandwidth scheduler, Telegram alerts, and PWA support. Fork of [VueTorrent](https://github.com/VueTorrent/VueTorrent). | Vue 3, TypeScript, Vite | [Releases](https://biossystem.github.io/AuraTorrent/releases/) |
 | **[OriginalMS](https://github.com/BiosSystem/OriginalMS)** | ![release](https://img.shields.io/github/v/release/BiosSystem/OriginalMS?style=flat-square&label=) | MapleStory v62 (GMS 2008) server stack with party quests, bosses, and Docker Compose deployment. Based on OdinMS. | Java 8, Apache MINA, MySQL, Docker | [Releases](https://biossystem.github.io/OriginalMS/releases/) |
