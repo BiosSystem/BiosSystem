@@ -4,7 +4,7 @@
 
 I write automation, backend services, and operational tooling in **Python**, **Go**, **Bash**, **PowerShell**, and **TypeScript**, running live workloads across cloud, Linux, Windows, and self-hosted NAS environments.
 
-[Bios System](https://bios-system.net/s/gh-portal) · [Request access](https://bios-system.net/s/gh-request) · [Changelog](https://bios-system.net/s/gh-changelog) · [Live status](https://bios-system.net/s/gh-status)
+[Bios System](https://snipli.fyi/gh-portal) · [Request access](https://snipli.fyi/gh-request) · [Changelog](https://snipli.fyi/gh-changelog) · [Live status](https://snipli.fyi/gh-status)
 
 ## Focus Areas
 
@@ -26,24 +26,24 @@ I write automation, backend services, and operational tooling in **Python**, **G
 
 ## Products
 
-Hallpazz, Mergepazz and Workspace Manager open by request: [ask for access](https://bios-system.net/s/gh-request) and a person answers by email.
+Hallpazz, Mergepazz and Workspace Manager open by request: [ask for access](https://snipli.fyi/gh-request) and a person answers by email.
 
 | Product | For | What it does | Built with | Status |
 |---|---|---|---|---|
-| **[Hallpazz](https://bios-system.net/s/gh-hallpazz)** | Engineering and DevOps | Production access that ends by itself. People and AI agents ask for a database, a cluster or a server for minutes, a rule or a teammate approves it, and a tamper-evident log keeps every request, decision and grant. Works from the console, the command line, Slack, Backstage and Terraform. | TypeScript, Fastify, React, PostgreSQL, Docker, Helm | Early access |
-| **[Mergepazz](https://bios-system.net/s/gh-mergepazz)** | Engineering and DevOps | Reviews every pull request on your own servers, with your own AI key. Comments on the lines, searches new code for leaked keys before a model is asked, follows rules written in plain language, and sets a check on the exact commit it read. | TypeScript, Python, React, PostgreSQL, Docker | Coming soon |
-| **[Workspace Manager](https://bios-system.net/s/gh-workspace)** | HR and workplace teams | Desks, meeting rooms and parking on one floor plan, with 3D offices, people search and requests to the workspace team. In English, Hebrew and Russian. | TypeScript, Express, React, PostgreSQL, SQLite | Early access |
-| **[Sniplink](https://bios-system.net/s/gh-sniplink)** | Campaigns, shops and creators | Short links and QR codes that count people and keep bots out of the numbers, with end dates, click limits, passwords, bulk creation and an API. | Python, FastAPI, React, SQLite | Open, five links without an account |
+| **[Hallpazz](https://snipli.fyi/gh-hallpazz)** | Engineering and DevOps | Production access that ends by itself. People and AI agents ask for a database, a cluster or a server for minutes, a rule or a teammate approves it, and a tamper-evident log keeps every request, decision and grant. Works from the console, the command line, Slack, Backstage and Terraform. | TypeScript, Fastify, React, PostgreSQL, Docker, Helm | Early access |
+| **[Mergepazz](https://snipli.fyi/gh-mergepazz)** | Engineering and DevOps | Reviews every pull request on your own servers, with your own AI key. Comments on the lines, searches new code for leaked keys before a model is asked, follows rules written in plain language, and sets a check on the exact commit it read. | TypeScript, Python, React, PostgreSQL, Docker | Coming soon |
+| **[Workspace Manager](https://snipli.fyi/gh-workspace)** | HR and workplace teams | Desks, meeting rooms and parking on one floor plan, with 3D offices, people search and requests to the workspace team. In English, Hebrew and Russian. | TypeScript, Express, React, PostgreSQL, SQLite | Early access |
+| **[Sniplink](https://snipli.fyi/gh-sniplink)** | Campaigns, shops and creators | Short links and QR codes that count people and keep bots out of the numbers, with end dates, click limits, passwords, bulk creation and an API. | Python, FastAPI, React, SQLite | Open, five links without an account |
 
 ## Services and Partners
 
 | Service | What it does | Access |
 |---|---|---|
-| **[StreamHub](https://bios-system.net/s/gh-streamhub)** | Up to eight Twitch, YouTube and Kick streams on one screen. | Early access, with a Bios System account |
-| **[Telegram Bot Builder](https://bios-system.net/s/gh-portal)** | Store, paid channel, order form and community bots from 62 ready templates. | Early access, with a Bios System account |
-| **[StatZilla](https://bios-system.net/s/gh-statzilla)** | Player lookup by tag for Brawl Stars, Clash Royale and Clash of Clans: trophies, win rates and battle history. | Open |
-| **[Steady](https://bios-system.net/s/gh-steady)** (partner) | Browser test of speed, latency and jitter, in about 20 seconds. | Open |
-| **[BetForge](https://bios-system.net/s/gh-betforge)** (partner) | Sportsbook, bet builder and exchange that an operator runs under its own name. | Open tour |
+| **[StreamHub](https://snipli.fyi/gh-streamhub)** | Up to eight Twitch, YouTube and Kick streams on one screen. | Early access, with a Bios System account |
+| **[Telegram Bot Builder](https://snipli.fyi/gh-portal)** | Store, paid channel, order form and community bots from 62 ready templates. | Early access, with a Bios System account |
+| **[StatZilla](https://snipli.fyi/gh-statzilla)** | Player lookup by tag for Brawl Stars, Clash Royale and Clash of Clans: trophies, win rates and battle history. | Open |
+| **[Steady](https://snipli.fyi/gh-steady)** (partner) | Browser test of speed, latency and jitter, in about 20 seconds. | Open |
+| **[BetForge](https://snipli.fyi/gh-betforge)** (partner) | Sportsbook, bet builder and exchange that an operator runs under its own name. | Open tour |
 
 Every new account is reviewed by a person before it opens.
 
@@ -51,12 +51,12 @@ Every new account is reviewed by a person before it opens.
 
 | Project | Latest | Overview | Stack | Downloads |
 |---|---|---|---|---|
-| **[writehawk](https://github.com/BiosSystem/writehawk)** | ![release](https://img.shields.io/github/v/release/BiosSystem/writehawk?style=flat-square&label=) | Finds programs that keep rewriting the same file and wear out the SSD, and explains what to do. Windows 10 and 11, with Linux and NAS as a preview. | Python 3.11+ (stdlib) | [Guide](https://bios-system.net/s/gh-writehawk) · [Releases](https://bios-system.net/s/gh-writehawk-releases) |
-| **[Winnow](https://github.com/BiosSystem/Winnow)** | ![release](https://img.shields.io/github/v/release/BiosSystem/Winnow?style=flat-square&label=) | Removes bloat and telemetry from Windows 11 with pre-apply registry backups, rollback, and full undo. Fork of [Win11Debloat](https://github.com/Raphire/Win11Debloat). | PowerShell 5.1 | [Releases](https://bios-system.net/s/gh-winnow) |
-| **[AuraTorrent](https://github.com/BiosSystem/AuraTorrent)** | ![release](https://img.shields.io/github/v/release/BiosSystem/AuraTorrent?style=flat-square&label=) | Web UI for qBittorrent with a bandwidth scheduler, Telegram alerts, and PWA support. Fork of [VueTorrent](https://github.com/VueTorrent/VueTorrent). | Vue 3, TypeScript, Vite | [Releases](https://bios-system.net/s/gh-auratorrent) |
-| **[OriginalMS](https://github.com/BiosSystem/OriginalMS)** | ![release](https://img.shields.io/github/v/release/BiosSystem/OriginalMS?style=flat-square&label=) | MapleStory v62 (GMS 2008) server stack with party quests, bosses, and Docker Compose deployment. Based on OdinMS. | Java 8, Apache MINA, MySQL, Docker | [Releases](https://bios-system.net/s/gh-originalms) |
-| **[ApexShock](https://github.com/BiosSystem/ApexShock)** | ![release](https://img.shields.io/github/v/release/BiosSystem/ApexShock?style=flat-square&label=) | Top-down 3v3 sci-fi mobile hero arena brawler for Android with 6 Vanguard heroes and Vulkan Mobile rendering. | Godot 4.3, GDScript | [Releases](https://bios-system.net/s/gh-apexshock) |
-| **[Neon Arcade](https://github.com/BiosSystem/retro-game-replicas)** | ![release](https://img.shields.io/github/v/release/BiosSystem/retro-game-replicas?style=flat-square&label=) | 28 original procedural arcade games with zero external assets. Offline PWA plus macOS, Windows, and Linux desktop builds. | TypeScript, Phaser 4, Tauri | [Releases](https://bios-system.net/s/gh-neon-arcade) |
+| **[writehawk](https://github.com/BiosSystem/writehawk)** | ![release](https://img.shields.io/github/v/release/BiosSystem/writehawk?style=flat-square&label=) | Finds programs that keep rewriting the same file and wear out the SSD, and explains what to do. Windows 10 and 11, with Linux and NAS as a preview. | Python 3.11+ (stdlib) | [Guide](https://snipli.fyi/gh-writehawk) · [Releases](https://snipli.fyi/gh-writehawk-releases) |
+| **[Winnow](https://github.com/BiosSystem/Winnow)** | ![release](https://img.shields.io/github/v/release/BiosSystem/Winnow?style=flat-square&label=) | Removes bloat and telemetry from Windows 11 with pre-apply registry backups, rollback, and full undo. Fork of [Win11Debloat](https://github.com/Raphire/Win11Debloat). | PowerShell 5.1 | [Releases](https://snipli.fyi/gh-winnow) |
+| **[AuraTorrent](https://github.com/BiosSystem/AuraTorrent)** | ![release](https://img.shields.io/github/v/release/BiosSystem/AuraTorrent?style=flat-square&label=) | Web UI for qBittorrent with a bandwidth scheduler, Telegram alerts, and PWA support. Fork of [VueTorrent](https://github.com/VueTorrent/VueTorrent). | Vue 3, TypeScript, Vite | [Releases](https://snipli.fyi/gh-auratorrent) |
+| **[OriginalMS](https://github.com/BiosSystem/OriginalMS)** | ![release](https://img.shields.io/github/v/release/BiosSystem/OriginalMS?style=flat-square&label=) | MapleStory v62 (GMS 2008) server stack with party quests, bosses, and Docker Compose deployment. Based on OdinMS. | Java 8, Apache MINA, MySQL, Docker | [Releases](https://snipli.fyi/gh-originalms) |
+| **[ApexShock](https://github.com/BiosSystem/ApexShock)** | ![release](https://img.shields.io/github/v/release/BiosSystem/ApexShock?style=flat-square&label=) | Top-down 3v3 sci-fi mobile hero arena brawler for Android with 6 Vanguard heroes and Vulkan Mobile rendering. | Godot 4.3, GDScript | [Releases](https://snipli.fyi/gh-apexshock) |
+| **[Neon Arcade](https://github.com/BiosSystem/retro-game-replicas)** | ![release](https://img.shields.io/github/v/release/BiosSystem/retro-game-replicas?style=flat-square&label=) | 28 original procedural arcade games with zero external assets. Offline PWA plus macOS, Windows, and Linux desktop builds. | TypeScript, Phaser 4, Tauri | [Releases](https://snipli.fyi/gh-neon-arcade) |
 
 ## DevOps Take-Home Assignments
 
