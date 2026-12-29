@@ -30,17 +30,17 @@ Hallpazz, Mergepazz and Workspace Manager open by request: [ask for access](http
 
 | Product | For | What it does | Built with | Status |
 |---|---|---|---|---|
-| **[Hallpazz](https://snipli.fyi/gh-hallpazz)** | Engineering and DevOps | Production access that ends by itself. People and AI agents ask for a database, a cluster or a server for minutes, a rule or a teammate approves it, and a tamper-evident log keeps every request, decision and grant. Works from the console, the command line, Slack, Backstage and Terraform. | TypeScript, Fastify, React, PostgreSQL, Docker, Helm | Early access |
-| **[Mergepazz](https://snipli.fyi/gh-mergepazz)** | Engineering and DevOps | Reviews every pull request on your own servers, with your own AI key. Comments on the lines, searches new code for leaked keys before a model is asked, follows rules written in plain language, and sets a check on the exact commit it read. | TypeScript, Python, React, PostgreSQL, Docker | Coming soon |
-| **[Workspace Manager](https://snipli.fyi/gh-workspace)** | HR and workplace teams | Desks, meeting rooms and parking on one floor plan, with 3D offices, people search and requests to the workspace team. In English, Hebrew and Russian. | TypeScript, Express, React, PostgreSQL, SQLite | Early access |
+| **[Hallpazz](https://snipli.fyi/gh-hallpazz)** | Engineering and DevOps | Production access that ends by itself. People and AI agents ask for a database, a cluster or a server for minutes, a rule or a teammate approves it, and a tamper-evident log keeps every request, decision and grant. Works from the console, the command line, Slack, Backstage and Terraform. | TypeScript, Fastify, React, PostgreSQL, Docker, Helm | By request |
+| **[Mergepazz](https://snipli.fyi/gh-mergepazz)** | Engineering and DevOps | Reviews every pull request on your own servers, with your own AI key. Comments on the lines, searches new code for leaked keys before a model is asked, follows rules written in plain language, and sets a check on the exact commit it read. | TypeScript, Python, React, PostgreSQL, Docker | By request |
+| **[Workspace Manager](https://snipli.fyi/gh-workspace)** | HR and workplace teams | Desks, meeting rooms and parking on one floor plan, with 3D offices, people search and requests to the workspace team. In English, Hebrew and Russian. | TypeScript, Express, React, PostgreSQL, SQLite | By request |
 | **[Sniplink](https://snipli.fyi/gh-sniplink)** | Campaigns, shops and creators | Short links and QR codes that count people and keep bots out of the numbers, with end dates, click limits, passwords, bulk creation and an API. | Python, FastAPI, React, SQLite | Open, five links without an account |
 
 ## Services and Partners
 
 | Service | What it does | Access |
 |---|---|---|
-| **[StreamHub](https://snipli.fyi/gh-streamhub)** | Up to eight Twitch, YouTube and Kick streams on one screen. | Early access, with a Bios System account |
-| **[Telegram Bot Builder](https://snipli.fyi/gh-portal)** | Store, paid channel, order form and community bots from 62 ready templates. | Early access, with a Bios System account |
+| **[StreamHub](https://snipli.fyi/gh-streamhub)** | Up to eight Twitch, YouTube and Kick streams on one screen. | Open, two streams without an account |
+| **[Telegram Bot Builder](https://snipli.fyi/gh-portal)** | Store, paid channel, order form and community bots from 62 ready templates. | By request |
 | **[Steady](https://snipli.fyi/gh-steady)** (partner) | Browser test of speed, latency and jitter, in about 20 seconds. | Open |
 | **[BetForge](https://snipli.fyi/gh-betforge)** (partner) | Sportsbook, bet builder and exchange that an operator runs under its own name. | Open tour |
 
