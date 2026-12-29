@@ -41,7 +41,6 @@ Hallpazz, Mergepazz and Workspace Manager open by request: [ask for access](http
 |---|---|---|
 | **[StreamHub](https://snipli.fyi/gh-streamhub)** | Up to eight Twitch, YouTube and Kick streams on one screen. | Early access, with a Bios System account |
 | **[Telegram Bot Builder](https://snipli.fyi/gh-portal)** | Store, paid channel, order form and community bots from 62 ready templates. | Early access, with a Bios System account |
-| **[StatZilla](https://snipli.fyi/gh-statzilla)** | Player lookup by tag for Brawl Stars, Clash Royale and Clash of Clans: trophies, win rates and battle history. | Open |
 | **[Steady](https://snipli.fyi/gh-steady)** (partner) | Browser test of speed, latency and jitter, in about 20 seconds. | Open |
 | **[BetForge](https://snipli.fyi/gh-betforge)** (partner) | Sportsbook, bet builder and exchange that an operator runs under its own name. | Open tour |
 
